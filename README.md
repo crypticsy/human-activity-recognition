@@ -22,9 +22,9 @@ The system is designed to process and analyze the sensor data to predict and rec
 <br/>
 
 
-## 📊 Dataset
+## Dataset
 
-Dataset is available at [CASAS Smart Home Data Set - Dataset 17](https://casas.wsu.edu/datasets/aruba.zip). The dataset contains sensor readings and corresponding activity labels collected from a smart home environment. The activities include:
+New version of the dataset is available at [CASAS Smart Home Data Set](https://zenodo.org/records/15708568). The dataset contains sensor readings and corresponding activity labels collected from a smart home environment. The activities include:
 - Relax (2910)
 - Meal_Preparation (1606)
 - Enter_Home (431)
@@ -41,7 +41,7 @@ Dataset is available at [CASAS Smart Home Data Set - Dataset 17](https://casas.w
 <br/>
 
 
-### 📋 Requirements
+### Requirements
 To run this project by yourself, you need:
 - Python 3.7+
 
@@ -54,14 +54,9 @@ pip install -r requirements.txt
 
 <br>
 
-## 🖥️ Usage
+### Usage
 
-1. Download the dataset from [CASAS Smart Home Data Set - Dataset 17](https://casas.wsu.edu/datasets/aruba.zip).
-2. Unzip the downloaded file and place the `data.txt` file in the `aruba` folder.
-3. Run the `model.ipynb` file  followed by the `process.ipynb` file to train the model and process the data. The trained model will be saved as `model.pkl`.
-4. Move the `normalized_data.csv` and `time_series_data.csv` files to the `data` folder.
-5. Replace the `model.pkl` file in the `data` folder with the one generated in step 3.
-6. Run the following command to start the Streamlit server:
+Run the following command to start the Streamlit server:
 ```bash
-streamlit run Home.py
+streamlit run app.py
 ```

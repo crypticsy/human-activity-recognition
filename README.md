@@ -24,7 +24,7 @@ The system is designed to process and analyze the sensor data to predict and rec
 
 ## Dataset
 
-New version of the dataset is available at [CASAS Smart Home Data Set](https://zenodo.org/records/15708568). The dataset contains sensor readings and corresponding activity labels collected from a smart home environment. The activities include:
+Old version of the dataset is available at [CASAS Smart Home Data Set](https://github.com/dbouchabou/Fully-Convolutional-Network-Smart-Homes/blob/master/datasets/original_datasets.7z). The dataset contains sensor readings and corresponding activity labels collected from a smart home environment. The activities include:
 - Relax (2910)
 - Meal_Preparation (1606)
 - Enter_Home (431)
